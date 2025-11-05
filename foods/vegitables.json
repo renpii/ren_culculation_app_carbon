@@ -1,0 +1,23 @@
+{
+    "キャベツ": {"carbon":0.03,"calorie":0.23},
+    "レタス":{"carbon":0.02,"calorie":0.14},
+    "ほうれん草":{"carbon":0.01,"calorie":0.22},
+    "小松菜":{"carbon":0.02,"calorie":0.20},
+    "ブロッコリー":{"carbon":0.02,"calorie":0.34},
+    "トマト":{"carbon":0.03,"calorie":0.19},
+    "玉ねぎ":{"carbon":0.07,"calorie":0.37},
+    "ピーマン":{"carbon":0.02,"calorie":0.22},
+    "ナス":{"carbon":0.03,"calorie":0.20},
+    "きゅうり":{"carbon":0.02,"calorie":0.14},
+    "コーン":{"carbon":0.19,"calorie":0.92},
+    "ジャガイモ":{"carbon":0.17,"calorie":0.76},
+    "サツマイモ":{"carbon":0.29,"calorie":1.32},
+    "かぼちゃ":{"carbon":0.12,"calorie":0.49},
+    "長芋":{"carbon":0.13,"calorie":0.65},
+    "枝豆":{"carbon":0.07,"calorie":1.35},
+    "アボカド": {"carbon":0.02,"calorie":1.87},
+    "白ネギ": {"carbon":0.58,"calorie":0.35},
+    "青ネギ": {"carbon":0.33,"calorie":0.28}
+    
+}
+

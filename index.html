@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>糖質　カロリー計算</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>糖質　カロリー計算アプリ</h1>
+    
+    <div class="input-area">
+       
+    <select  id="category">
+        <option value="main">主食</option>
+        <option value="meat">肉類</option>
+        <option value="fish">魚類</option>
+        <option value="vegitables">野菜</option>
+        <option value="fruits">フルーツ</option>
+        <option value="others">その他</option>
+    </select>
+    
+        <select id="foodselect" >
+            <option value="" disabled>カテゴリを選択してください</option>
+        </select>
+        <input type="number" id="foodweight" placeholder="量（g）">
+        <button id="addbtn">追加</button>
+    </div>
+
+    <table id="foodtable">
+        <thead>
+            <tr>
+                <th>食材名</th>
+                <th>量</th>
+                <th>糖質</th>
+                <th>カロリー</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+    <div class="result">
+        <p>合計糖質：<span id="totalcarbonhydrate">0</span>g</p>
+        <p>合計カロリー：<span id="totalcalorie">0</span>kcal</p>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

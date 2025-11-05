@@ -1,0 +1,17 @@
+{
+    "白米": {"carbon":0.37,"calorie":1.68},
+    "玄米":{"carbon":0.23,"calorie":1.65},
+    "雑穀米":{"carbon":0.30,"calorie":1.60},
+    "餅":{"carbon":0.50,"calorie":2.33},
+    "食パン":{"carbon":0.48,"calorie":2.64},
+    "ロールパン":{"carbon":0.50,"calorie":2.90},
+    "フランスパン":{"carbon":0.55,"calorie":2.80},
+    "パスタ":{"carbon":0.30,"calorie":1.49},
+    "そば":{"carbon":0.24,"calorie":1.04},
+    "うどん":{"carbon":0.21,"calorie":1.05},
+    "中華麺":{"carbon":0.27,"calorie":1.30},
+    "オートミール":{"carbon":0.60,"calorie":3.80},
+    "コーンフレーク":{"carbon":0.80,"calorie":3.80}
+
+}
+

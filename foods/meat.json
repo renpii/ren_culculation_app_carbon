@@ -1,0 +1,16 @@
+
+
+{
+    "鶏むね": {"carbon":0.00,"calorie":1.02},
+    "鶏モモ":{"carbon":0.00,"calorie":2.04},
+    "ささみ":{"carbon":0.00,"calorie":0.98},
+    "豚ロース":{"carbon":0,"calorie":2.17},
+    "豚バラ":{"carbon":0,"calorie":3.87},
+    "牛モモ":{"carbon":0,"calorie":1.86},
+    "牛バラ":{"carbon":0,"calorie":4.51},
+    "ハム":{"carbon":0.03,"calorie":1.45},
+    "ウインナー":{"carbon":0.05,"calorie":2.94}
+    
+
+}
+

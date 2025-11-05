@@ -1,0 +1,9 @@
+{
+    "バナナ": {"carbon":0.21,"calorie":0.86},
+    "りんご": {"carbon":0.13,"calorie":0.52},
+    "みかん": {"carbon":0.10,"calorie":0.45},
+    "ブドウ": {"carbon":0.17,"calorie":0.69},
+    "いちご": {"carbon":0.06,"calorie":0.34},
+    "パイナップル": {"carbon":0.13,"calorie":0.50}
+
+}

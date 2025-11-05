@@ -1,0 +1,65 @@
+
+body{
+    font-family: "Yu Gothic",sans-serif;
+    max-width: 600px;
+    padding: 20px;
+    background: #fafafa;
+
+}
+h1{
+    text-align: center;
+    margin-bottom: 30px;
+
+}
+.input-area{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+input,button{
+    padding: 10px;
+    font-size: 16px;
+    flex: 1;
+    min-width: 100px;
+}
+button{
+    background-color: #4ca0af5e;
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #af4c4c5c;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px;
+    background-color: white;
+}
+th,td{
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.result{
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    background: #fff;
+    padding: 10px;
+    border-radius: 8px;
+}
+@media(max-width:480px){
+    body{
+        padding: 10px;
+    }
+    th,td{
+        padding: 6px;
+        font-size: 14px;
+    }
+    input,button{
+        font-size: 14px;
+        flex: 100%;
+    }
+}
