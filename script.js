@@ -6,6 +6,7 @@ const categorySelect = document.getElementById("category");
 const foodselector = document.getElementById("foodselect");
 const foodweight = document.getElementById("foodweight");
 const addbtn = document.getElementById("addbtn");
+const tbody = document.querySelector('tbody');
 const foodtable = document.querySelector("#foodtable tbody");
 const totalcarbonhydrate = document.getElementById("totalcarbonhydrate");
 const totalcalorie = document.getElementById("totalcalorie");
@@ -37,6 +38,20 @@ categorySelect.addEventListener("change", async () => {
     }
 });
 
+function updatetotal () {
+    let sugarsum =0;
+    let caloriesum = 0;
+    tbody.querySelectorAll('tr').forEach ( row =>{
+        const tds = row.querySelectorAll('td');
+        sugarsum += parseFloat(tds[2].textContent );
+        caloriesum += parseFloat(tds[3].textContent);
+    });
+    totalS =sugarsum ; 
+    totalC = caloriesum;
+    totalcarbonhydrate.textContent = totalS.toFixed(1);
+    totalcalorie.textContent  = totalC.toFixed(1);
+}
+
 
 addbtn.addEventListener("click", () => {
     const name = foodselector.value;
@@ -57,9 +72,9 @@ addbtn.addEventListener("click", () => {
         return;
     }
 
-   
-    const carbon = (data.carbon * weight) ;
-    const calorie = (data.calorie * weight) ;
+    const info = data;
+    const carbon = (info.carbon * weight) ;
+    const calorie = (info.calorie * weight) ;
 
   
     const row = document.createElement("tr");
@@ -71,12 +86,8 @@ addbtn.addEventListener("click", () => {
         <td><button class="delete-btn">削除</button></td>
     `;
     foodtable.appendChild(row);
-
     
-    totalS += carbon;
-    totalC += calorie;
-    totalcarbonhydrate.textContent = totalS.toFixed(1);
-    totalcalorie.textContent = totalC.toFixed(1);
+    updatetotal();
 
     
     foodselector.value = "";
@@ -85,5 +96,6 @@ addbtn.addEventListener("click", () => {
     const deletebtn = row.querySelector(".delete-btn");
     deletebtn.addEventListener("click", () => {
         row.remove();
+        updatetotal();
     });
 });
